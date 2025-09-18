@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Outfit - Combinações Executivas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Smart Outfit</h1>
+            <p>Combinações executivas, jovens e modernas</p>
+        </header>
+
+        <div class="tabs">
+            <button class="tab-btn active" onclick="showTab('wardrobe')">Meu Guarda-roupa</button>
+            <button class="tab-btn" onclick="showTab('generator')">Gerar Looks</button>
+            <button class="tab-btn" onclick="showTab('weekly')">Semana de Trabalho</button>
+        </div>
+
+        <!-- Aba Guarda-roupa -->
+        <div id="wardrobe" class="tab-content active">
+            <div class="add-item-section">
+                <h2>Adicionar Peça</h2>
+                <div class="form-group">
+                    <select id="category">
+                        <option value="calcas">Calças</option>
+                        <option value="camisetas">Camisetas</option>
+                        <option value="tenis">Tênis</option>
+                        <option value="saias">Saias</option>
+                    </select>
+                    <input type="text" id="itemName" placeholder="Nome da peça">
+                    <input type="color" id="itemColor" value="#000000">
+                    <button onclick="addItem()">Adicionar</button>
+                </div>
+            </div>
+
+            <div class="wardrobe-grid">
+                <div class="category-section">
+                    <h3>Calças</h3>
+                    <div id="calcas-list" class="items-list"></div>
+                </div>
+                <div class="category-section">
+                    <h3>Camisetas</h3>
+                    <div id="camisetas-list" class="items-list"></div>
+                </div>
+                <div class="category-section">
+                    <h3>Tênis</h3>
+                    <div id="tenis-list" class="items-list"></div>
+                </div>
+                <div class="category-section">
+                    <h3>Saias</h3>
+                    <div id="saias-list" class="items-list"></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Aba Gerador -->
+        <div id="generator" class="tab-content">
+            <h2>Gerar Combinação</h2>
+            <div class="generator-options">
+                <label>
+                    <input type="radio" name="lookType" value="calca" checked> Look com Calça
+                </label>
+                <label>
+                    <input type="radio" name="lookType" value="saia"> Look com Saia
+                </label>
+            </div>
+            <button onclick="generateLook()" class="generate-btn">Gerar Look</button>
+            
+            <div id="generated-look" class="look-display"></div>
+        </div>
+
+        <!-- Aba Semana -->
+        <div id="weekly" class="tab-content">
+            <h2>Planejamento Semanal</h2>
+            <button onclick="generateWeeklyLooks()" class="generate-btn">Gerar Semana Completa</button>
+            
+            <div id="weekly-looks" class="weekly-grid">
+                <div class="day-look">
+                    <h3>Segunda-feira</h3>
+                    <div id="monday-look" class="look-display"></div>
+                </div>
+                <div class="day-look">
+                    <h3>Terça-feira</h3>
+                    <div id="tuesday-look" class="look-display"></div>
+                </div>
+                <div class="day-look">
+                    <h3>Quarta-feira</h3>
+                    <div id="wednesday-look" class="look-display"></div>
+                </div>
+                <div class="day-look">
+                    <h3>Quinta-feira</h3>
+                    <div id="thursday-look" class="look-display"></div>
+                </div>
+                <div class="day-look">
+                    <h3>Sexta-feira</h3>
+                    <div id="friday-look" class="look-display"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
