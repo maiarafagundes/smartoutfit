@@ -498,4 +498,4 @@ Projeto desenvolvido como demonstração das capacidades do Amazon Q Developer d
 
 ---
 
-**Desenvolvido com ❤️ usando Amazon Q Developer no TDC SP 2025**
+**Desenvolvido com ❤️ usando Amazon Q Developer no TDC SP 2025** Por Mai Fagundes
